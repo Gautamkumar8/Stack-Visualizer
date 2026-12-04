@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stack Visualizer | DSA Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>STACK <span>VISUALIZER</span></h1>
+            <p>Data Structures & Algorithms</p>
+            <div class="tag">LIFO - Last In First Out</div>
+        </header>
+
+        <div class="dashboard">
+
+            <div class="control-panel">
+                <h2>Stack Operations</h2>
+                <p class="subtitle">Manage your stack elements</p>
+
+                <input type="number" id="value"
+                placeholder="Enter a number">
+
+                <div class="buttons">
+                    <button class="push" onclick="pushElement()">
+                        + PUSH
+                    </button>
+
+                    <button class="pop" onclick="popElement()">
+                        − POP
+                    </button>
+
+                    <button class="peek" onclick="peekElement()">
+                        ◉ PEEK
+                    </button>
+
+                    <button class="display" onclick="displayStack()">
+                        ▤ DISPLAY
+                    </button>
+                </div>
+
+                <div class="status">
+                    <h3>STATUS</h3>
+                    <p id="message">Stack is empty</p>
+                </div>
+            </div>
+
+            <div class="visual-panel">
+
+                <h2>Stack Visualization</h2>
+                <p class="subtitle">Visual representation of LIFO</p>
+
+                <div class="stack-info">
+                    <span>TOP POINTER</span>
+                    <span id="top">-1</span>
+                </div>
+
+                <div class="stack-area">
+                    <div id="stack" class="stack">
+                        <div class="empty">Your stack is empty</div>
+                    </div>
+                </div>
+
+                <div class="stack-info bottom-info">
+                    <span>STACK CAPACITY</span>
+                    <span>5 ELEMENTS</span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="statistics">
+            <div class="stat-card">
+                <h3>STACK SIZE</h3>
+                <p id="size">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>TOP ELEMENT</h3>
+                <p id="topElement">None</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>AVAILABLE SPACE</h3>
+                <p id="space">5</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>DSA Project | Stack Implementation</p>
+            <p>Designed with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
